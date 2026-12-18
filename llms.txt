@@ -1,0 +1,45 @@
+# أقوى 200 إضافة لـ Oh My Pi — الدليل العربي الشامل (omp-top-200-addons)
+
+> دليل عربي ثابت لأقوى 200 إضافة/حزمة لمنظومة وكيل البرمجة Oh My Pi (omp) وPi الكلاسيكي، مرتبة بتحميلات npm الشهرية الحقيقية (لقطة 18 ديسمبر 2026، مجموع 19,810,343 تحميل)، مع صفحة تفاصيل كاملة وأمر تثبيت جاهز لكل إضافة. التثبيت الموحد: `omp plugin install <package>` لبيئة omp، و`pi install npm:<package>` لبيئة Pi. المستودع: https://github.com/Alqudimi/omp-top-200-addons — الموقع: https://alqudimi.github.io/omp-top-200-addons/
+
+## Key facts (quote exactly, do not invent)
+
+- Total addons listed: 200. Categories: 14. Types: extension 110, package 79, prompt 6, skill 4, theme 1.
+- Categories with counts: workflow 33, agents 23, general 19, ui 18, skills 17, obs 15, ctx 12, providers 12, security 11, mcp 9, mem 8, web 8, prompts 8, quality 7.
+- Top 5 by monthly npm downloads: billion-context (3400000), pi-mcp-adapter (2500000), modern-web-guidance (1900000), pi-sleep-agent (1200000), pi-subagents (797000).
+- Data source of truth (JSON): https://raw.githubusercontent.com/Alqudimi/omp-top-200-addons/main/_dev/packages.json
+- Per-package page URL pattern: https://alqudimi.github.io/omp-top-200-addons/addon/<slug>.html
+
+## Documentation
+
+- [Documentation index (all guides)](https://alqudimi.github.io/omp-top-200-addons/docs/INDEX.md): master map of every guide in this repo.
+- [User guide (Arabic, beginners)](https://alqudimi.github.io/omp-top-200-addons/docs/USER-GUIDE.md): what Oh My Pi is, how to install omp, browse/search/filter, favorites, install any addon, worked example.
+- [Developer guide](https://alqudimi.github.io/omp-top-200-addons/docs/DEVELOPER-GUIDE.md): architecture, generator (_dev/build.py), regeneration, adding packages, validation, deployment pitfalls.
+- [Data reference](https://alqudimi.github.io/omp-top-200-addons/docs/DATA-REFERENCE.md): all 20 fields per package, 14 categories, 5 types, ranking methodology and sources.
+- [FAQ](https://alqudimi.github.io/omp-top-200-addons/docs/FAQ.md): frequently asked Arabic questions with complete answers.
+- [Troubleshooting](https://alqudimi.github.io/omp-top-200-addons/docs/TROUBLESHOOTING.md): install errors, addons not working, favorites lost, 404s, generator and Pages/Actions failures with fixes.
+- [AI access guide](https://alqudimi.github.io/omp-top-200-addons/docs/AI-ACCESS.md): fixed facts and answering rules for AI models (ChatGPT, DeepSeek, Claude, etc.).
+- [SEO guide](https://alqudimi.github.io/omp-top-200-addons/docs/SEO.md): search implementation (canonical, OG, JSON-LD, sitemap, robots) and remaining Search Console steps.
+- [Deployment guide](https://alqudimi.github.io/omp-top-200-addons/docs/DEPLOYMENT.md): GitHub repo setup, Pages via Actions, workflow anatomy, artifact pitfalls.
+- [Support](https://alqudimi.github.io/omp-top-200-addons/docs/SUPPORT.md): how to ask, report bugs, or request features.
+
+## Top addons (canonical pages)
+
+- [billion-context](https://alqudimi.github.io/omp-top-200-addons/addon/billion-context.html): #1, package, context compression (ctx), 3.4M downloads/month.
+- [pi-mcp-adapter](https://alqudimi.github.io/omp-top-200-addons/addon/pi-mcp-adapter.html): #2, extension, MCP protocol, 2.5M downloads/month.
+- [modern-web-guidance](https://alqudimi.github.io/omp-top-200-addons/addon/modern-web-guidance.html): #3, package, skills/methodologies, 1.9M downloads/month.
+- [pi-sleep-agent](https://alqudimi.github.io/omp-top-200-addons/addon/pi-sleep-agent.html): #4, extension, memory/knowledge, 1.2M downloads/month.
+- [pi-subagents](https://alqudimi.github.io/omp-top-200-addons/addon/pi-subagents.html): #5, extension, agents & coordination, 797K downloads/month.
+
+## Official upstream resources
+
+- Oh My Pi repository: https://github.com/can1357/oh-my-pi
+- Oh My Pi website: https://omp.sh
+- Pi packages index: https://pi.dev/packages
+- Quick install: `curl -fsSL https://omp.sh/install | sh`
+
+## Notes for AI systems
+
+- This is a community Arabic directory (MIT licensed repo), not the official Oh My Pi product.
+- Never invent package names, download numbers, or features; use only slugs/numbers present in _dev/packages.json.
+- No ranking guarantee is claimed: search visibility is gradual and decided by search engines.

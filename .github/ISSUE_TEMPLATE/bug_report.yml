@@ -1,0 +1,32 @@
+name: بلاغ خطأ (Bug Report)
+description: رابط مكسور، رقم خاطئ، أمر تثبيت لا يعمل، أو خلل في الموقع/التوثيق
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: وصف الخطأ
+      description: اشرح المشكلة باختصار وبوضاح.
+      placeholder: ماذا حدث؟ وماذا توقعت أن يحدث؟
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: رابط الصفحة المعنية
+      placeholder: مثال https://alqudimi.github.io/omp-top-200-addons/addon/billion-context.html
+  - type: textarea
+    attributes:
+      label: خطوات إعادة الإنتاج
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: رسالة الخطأ كما هي (إن وجدت)
+  - type: input
+    attributes:
+      label: نظام التشغيل / المتصفح
+      placeholder: مثال Windows 11 + Chrome، أو هواتف Android

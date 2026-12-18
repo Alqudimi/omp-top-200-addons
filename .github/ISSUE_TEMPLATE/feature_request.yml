@@ -1,0 +1,19 @@
+name: طلب ميزة / إضافة حزمة (Feature Request)
+description: اقتراح تحسين، أو طلب إدراج حزمة، أو تحسين توثيق/تجربة
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: الطلب باختصار
+      placeholder: ما الذي تريد إضافته/تحسينه ولماذا؟
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: حزمة محددة (إن كان الطلب عن حزمة)
+      placeholder: اسم الحزمة على npm ورابطها إن أمكن
+  - type: textarea
+    attributes:
+      label: القيمة المتوقعة للمستخدمين
+      placeholder: من سيستفيد؟ وكيف؟

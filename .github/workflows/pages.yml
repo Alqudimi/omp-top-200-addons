@@ -32,8 +32,8 @@ jobs:
       - name: Stage site files (exclude dev sources)
         run: |
           mkdir -p _site
-          cp index.html 404.html _site/
-          cp -r addon assets _site/
+          cp index.html 404.html robots.txt sitemap.xml llms.txt _site/
+          cp -r addon assets docs _site/
           cp README.md LICENSE .nojekyll _site/ 2>/dev/null || true
           find _site -type f | sort | head -n 20
           echo "Staged files: $(find _site -type f | wc -l)"

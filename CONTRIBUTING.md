@@ -8,6 +8,10 @@
 
 1. عدّل `_dev/packages.json` — حقل الوصف العربي في `desc_ar` والفئة في `cat`.
 2. شغّل من جذر المشروع: `python3 _dev/build.py` — يعيد توليد الفهرس وصفحات التفاصيل والأصول تلقائياً.
+3. حدّث خريطة الموقع وافحص كل شيء: `python3 scripts/validate_docs.py --write-sitemap` (يجب أن يمر بلا أخطاء؛ ويعمل تلقائياً في CI عبر `validate.yml`).
+4. عاين محلياً: `python3 -m http.server 8000`.
+
+التفصيل التقني الكامل (المولّد ثنائي الوضع، قواعد الحقول، مزالق النشر) وقاموس الحقول: [docs/DEVELOPER-GUIDE.md](docs/DEVELOPER-GUIDE.md) و[docs/DATA-REFERENCE.md](docs/DATA-REFERENCE.md).
 
 الطريقة اليدوية: حدّث `assets/js/data.js` ثم انسخ أقرب ملف من `addon/` باسم جديد يطابق `slug` وعدّل حقوله.
 
@@ -17,13 +21,16 @@
 - تأكد أن صفحة التفاصيل في `addon/<slug>.html` تُفتح بلا أخطاء.
 - حافظ على الروابط النسبية (`assets/...` و`../assets/...`) حتى يعمل الموقع تحت مسار GitHub Pages الفرعي.
 - التحميلات والترتيب يجب أن تكون من بيانات npm/pi.dev الحقيقية، مع ذكر التاريخ.
+- شغّل `python3 scripts/validate_docs.py` — لا ترسل تعديلاً يفشل فيه الفاحص (يفحص البيانات والروابط الداخلية وخريطة الموقع).
+- إن غيّرت التوثيق (`docs/`) تأكد أن روابط Markdown الداخلية سليمة (يفحصها الفاحص نفسه).
 
 ## ملفات الصيانة
 
 | تريد تغيير… | افتح… |
 | --- | --- |
-| بطاقة أو بيانات | `assets/js/data.js` (أو `_dev/packages.json` ثم أعد التوليد) |
-| المظهر/الألوان | `assets/css/style.css` (متغيرات الألوان أعلى الملف) |
-| سلوك البحث/الفرز | `assets/js/app.js` |
+| بطاقة أو بيانات | `_dev/packages.json` ثم أعد التوليد (المصدر الحقيقي) |
+| المظهر/الألوان | `_dev/gen/css.py` (متغيرات الألوان أعلى النص) |
+| سلوك البحث/الفرز | `_dev/gen/js.py` (دالّتا `APP_JS`/`DETAIL_JS`) |
 | نصوص صفحة التفاصيل | قالب `DETAIL_TMPL` داخل `_dev/build.py` |
-| نبذة oh-my-pi | قالب `INDEX_TMPL` داخل `_dev/build.py` |
+| نبذة oh-my-pi والصفحة الرئيسية | قالب `INDEX_TMPL` داخل `_dev/build.py` |
+| أي توثيق/شرح | ملفات `docs/*.md` (الفهرس: [docs/INDEX.md](docs/INDEX.md)) |

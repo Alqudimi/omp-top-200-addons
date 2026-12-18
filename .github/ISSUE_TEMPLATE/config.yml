@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: التوثيق الكامل (كل الأدلة والشروحات)
+    url: https://github.com/Alqudimi/omp-top-200-addons/blob/main/docs/INDEX.md
+    about: ابدأ هنا لأي سؤال — دليل مستخدم، مطوّر، أسئلة شائعة، استكشاف أخطاء.
+  - name: الموقع المباشر
+    url: https://alqudimi.github.io/omp-top-200-addons/
+    about: تصفح الدليل وأوامر تثبيت الإضافات.

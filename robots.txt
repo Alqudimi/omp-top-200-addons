@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alqudimi.github.io/omp-top-200-addons/sitemap.xml
