@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (أداة التوليد في _dev/)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ناتج تجهيز النشر المحلي
+_site/
+*.local

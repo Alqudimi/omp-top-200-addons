@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@agimon-ai/po-core — إضافة Oh My Pi | الدليل العربي</title>
+<meta name="description" content="@agimon-ai/po-core — إضافة Oh My Pi: أنظمة تشغيل Po وخدماتها الأساسية القابلة لإعادة الاستخدام — النواة التي تُبنى عليها بقية حزم منظومة Po.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a371f7'/%3E%3Ctext x='32' y='42' font-size='34' text-anchor='middle' fill='white' font-family='monospace'%3Eπ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-pkg="agimon-ai-po-core">
+<div class="wrap">
+  <nav class="crumbs">
+    <a href="../index.html">الدليل</a>
+    <span class="sep">/</span>
+    <span>أدوات عامة</span>
+    <span class="sep">/</span>
+    <span style="direction:ltr;unicode-bidi:isolate;font-family:var(--mono)">@agimon-ai/po-core</span>
+  </nav>
+
+  <section class="dhero">
+    <h1>@agimon-ai/po-core</h1>
+    <div class="meta">
+      <span>الناشر: <b style="color:var(--tx)">agiflow-ai</b></span>
+      <span>· آخر نشر: 17 ديسمبر 2026</span>
+      <span>· التحميلات الشهرية: <b style="color:var(--acc2);font-family:var(--mono)">86،535</b></span>
+      <span>· الترتيب العام: <b style="color:var(--acc);font-family:var(--mono)">#33</b> من 200</span>
+    </div>
+    <div class="badges">
+      <span class="badge t-pkg">حزمة</span>
+      <span class="badge cat">أدوات عامة</span>
+      <span class="badge dl">86.5K تحميل/شهر</span>
+      <span class="tag" style="cursor:default">po</span><span class="tag" style="cursor:default">utilities</span>
+    </div>
+    <div class="installbox">
+      <div class="lbl">أمر التثبيت (Oh My Pi):</div>
+      <div class="row">
+        <code><b>omp plugin install</b> @agimon-ai/po-core</code>
+        <button class="copy" data-copy="omp plugin install @agimon-ai/po-core">نسخ الأمر</button>
+        <button class="fav" data-fav="agimon-ai-po-core" aria-label="المفضلة" title="أضفها إلى المفضلة"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 12.94l-3.72 2.18.79-4.22-2.86-2.8 4.24-.53L8 .75l1.55 3.82 4.24.53-2.86 2.8.79 4.22L8 12.94z"/></svg></button>
+      </div>
+      <div class="lbl" style="margin-top:10px">البديل على Pi الكلاسيكي:</div>
+      <div class="row"><code><b>pi install npm:</b>@agimon-ai/po-core</code></div>
+    </div>
+  </section>
+
+  <section class="doc">
+    <h2>ما هذه الإضافة؟</h2>
+    <p><b>@agimon-ai/po-core</b> أنظمة تشغيل Po وخدماتها الأساسية القابلة لإعادة الاستخدام — النواة التي تُبنى عليها بقية حزم منظومة Po. وهي حزمة npm في منظومة Pi: قد تجمع إضافات ومهارات وأدوات وملفات تهيئة معاً، وتُثبّت بالطريقة القياسية نفسها..</p><p>هذه الإضافة من الأدوات المساندة العامة لمنظومة Pi — تساند بقية المكونات وتكمل الفراغات.</p>
+    <blockquote class="note" style="border-color:var(--bd);background:var(--bg2)">
+      <b>الوصف الأصلي من npm:</b><br><span style="direction:ltr;unicode-bidi:isolate;display:block;font-size:12.5px;color:var(--tx2);margin-top:4px">Po runtime systems and reusable core services.</span>
+    </blockquote>
+  </section>
+
+  <section class="doc">
+    <h2>الوظيفة والقدرات</h2>
+    <ul>
+      <li><b>الغرض الأساسي:</b> أنظمة تشغيل Po وخدماتها الأساسية القابلة لإعادة الاستخدام — النواة التي تُبنى عليها بقية حزم منظومة Po.</li><li>تتبع مكوناتها قواعد التحميل القياسية في Pi: إضافات عند الإقلاع، ومهارات عند الحاجة، وأدوات بحسب تهيئتها.</li><li>الوسوم الدالة عليها على npm: <code>po، utilities</code>.</li><li>التثبيت موحّد عبر نظام حزم Pi على npm، وتظهر بعد التثبيت ضمن <code>/plugins list</code>.</li>
+    </ul>
+  </section>
+
+  <section class="doc">
+    <h2>التثبيت خطوة بخطوة</h2>
+    <ol>
+      <li><b>ثبّت Oh My Pi أولاً</b> إن لم يكن مثبتاً: <code>curl -fsSL https://omp.sh/install | sh</code> (أو <code>bun install -g @oh-my-pi/pi-coding-agent</code>؛ يتطلب bun 1.4.4 أو أحدث). على Windows: <code>irm https://omp.sh/install.ps1 | iex</code>.</li>
+      <li><b>ثبّت هذه الحزمة</b> من الطرفية: <code>omp plugin install @agimon-ai/po-core</code> — تثبيت npm قياسي داخل دليل إضافات omp (~/.omp/plugins) عبر bun.</li>
+      <li><b>البديل الرسمي على Pi</b> (الفهرس الموثق في pi.dev): <code>pi install npm:@agimon-ai/po-core</code>.</li>
+      <li><b>أعد فتح الجلسة</b> ثم تحقق من التثبيت بأمر <code>/plugins list</code> الذي يعرض ملحقات npm والماركت بليس المثبتة وحالة تفعيلها.</li>
+    </ol>
+    <p>ملاحظة: إضافات Pi تُحمّل عند بدء الجلسة؛ إن كانت الحزمة تتطلب مفاتيح أو متغيرات بيئة خاصة، فتفاصيلها في صفحة npm للحزمة (الرابط في جدول المعلومات أدناه).</p>
+  </section>
+
+  <section class="doc">
+    <h2>الاستخدام</h2>
+    <p>أنظمة تشغيل Po وخدماتها الأساسية القابلة لإعادة الاستخدام — النواة التي تُبنى عليها بقية حزم منظومة Po.</p><p>عملياً: بعد التثبيت تتبع مكونات الحزمة (أدواتها وأوامرها ومهاراتها) قواعد التحميل القياسية في Pi، وغالباً سترى أثرها مباشرة في أول جلسة تالية.</p>
+  </section>
+
+  <section class="doc">
+    <h2>الفائدة — لماذا تثبّتها؟</h2>
+    <p>قطعة مساندة تصنع الفرق في اليوم الطويل: أداة تصحح تفاصيل العمل اليومي مع منظومة Pi. وبالنسبة لهذه الحزمة تحديداً: أنظمة تشغيل Po وخدماتها الأساسية القابلة لإعادة الاستخدام — النواة التي تُبنى عليها بقية حزم منظومة Po.</p>
+    <p>تنصيبها قرار منخفض المخاطرة عموماً: إضافات Pi معزولة عن نواة الوكيل، ويمكن تعطيلها أو إزالتها بأمر واحد (<code>omp plugin uninstall @agimon-ai/po-core</code>) دون أثر جانبي على بقية النظام.</p>
+  </section>
+
+  <section class="doc">
+    <h2>معلومات الحزمة</h2>
+    <table class="infotable">
+      <tr><th>اسم الحزمة</th><td><span class="ltr">@agimon-ai/po-core</span></td></tr>
+      <tr><th>النوع</th><td>حزمة</td></tr>
+      <tr><th>الفئة</th><td>أدوات عامة</td></tr>
+      <tr><th>الناشر على npm</th><td><span class="ltr">agiflow-ai</span></td></tr>
+      <tr><th>آخر نشر</th><td>17 ديسمبر 2026</td></tr>
+      <tr><th>التحميلات (آخر شهر)</th><td><span class="ltr">86،535</span></td></tr>
+      <tr><th>الترتيب في هذا الدليل</th><td>#33 من 200 (بحسب التحميلات)</td></tr>
+      <tr><th>صفحة npm</th><td><a href="https://www.npmjs.com/package/@agimon-ai/po-core" target="_blank" rel="noopener">https://www.npmjs.com/package/@agimon-ai/po-core</a></td></tr>
+      <tr><th>المستودع</th><td><a href="https://github.com/AgiFlow/po" target="_blank" rel="noopener">https://github.com/AgiFlow/po</a></td></tr>
+      <tr><th>أمر التثبيت</th><td><span class="ltr">omp plugin install @agimon-ai/po-core</span></td></tr>
+    </table>
+    <div class="note"><b>المصدر:</b> البيانات أعلاه من سجل npm وفهرس pi.dev الرسمي بتاريخ 18 ديسمبر 2026، والوصف مترجم أميناً عن وصف الحزمة الرسمي. راجع صفحة npm للحزمة لآخر التحديثات والإصدارات.</div>
+  </section>
+
+  <section class="doc">
+    <h2>إضافات ذات صلة (أدوات عامة)</h2>
+    <div class="related">
+      <a class="relcard" href="juicesharp-rpiv-i18n.html">
+<span class="pname" dir="ltr">@juicesharp/rpiv-i18n</span>
+<span class="rdl">65.8K تحميل/شهر</span>
+<span class="rdesc">إضافة Pi: أساس التعريب لحزم rpiv-* — كشف اللغة، وأمر /languages، وذراع --locale، وسجل لغات عابر للحزم.</span>
+</a>
+<a class="relcard" href="agimon-ai-po-config.html">
+<span class="pname" dir="ltr">@agimon-ai/po-config</span>
+<span class="rdl">57.4K تحميل/شهر</span>
+<span class="rdesc">تحميل تهيئة منسوقة والتحقق منها مع خدمات المضيف لتأليف جلسات Po — طبقة الإعداد النمطية لمنظومة Po.</span>
+</a>
+<a class="relcard" href="agimon-ai-po-hashline.html">
+<span class="pname" dir="ltr">@agimon-ai/po-hashline</span>
+<span class="rdl">36.0K تحميل/شهر</span>
+<span class="rdesc">وسوم ملفات مرتبطة بلقطات ومرابط أسطر مشتركة لأدوات Po — أساس تعديلات hashline الدقيقة.</span>
+</a>
+<a class="relcard" href="agimon-ai-po-build.html">
+<span class="pname" dir="ltr">@agimon-ai/po-build</span>
+<span class="rdl">30.0K تحميل/شهر</span>
+<span class="rdesc">ماسح اصطلاحات المجلدات وإعدادات بناء مسبقة لإضافات Po.</span>
+</a>
+    </div>
+  </section>
+</div>
+
+<button class="backtop" title="عودة لأعلى"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 3.5l4.5 4.5H10v4.5H6V8H3.5L8 3.5z"/></svg></button>
+<script src="../assets/js/detail.js"></script>
+</body>
+</html>

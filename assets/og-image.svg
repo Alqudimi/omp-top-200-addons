@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#39d2c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0d1117"/>
+  <circle cx="1040" cy="80" r="320" fill="#a371f7" opacity="0.14"/>
+  <circle cx="120" cy="560" r="280" fill="#39d2c0" opacity="0.10"/>
+  <rect x="72" y="72" width="96" height="96" rx="24" fill="url(#g)"/>
+  <text x="120" y="142" font-size="64" text-anchor="middle" fill="#ffffff" font-family="monospace">&#960;</text>
+  <text x="1128" y="260" font-size="72" font-weight="800" text-anchor="end" fill="#e6edf3" font-family="Segoe UI,Tahoma,Arial,sans-serif">أقوى 200 إضافة لـ Oh My Pi</text>
+  <text x="1128" y="340" font-size="36" text-anchor="end" fill="#9aa7b4" font-family="Segoe UI,Tahoma,Arial,sans-serif">الدليل العربي الشامل — بحث وفئات وفرز وأوامر تثبيت جاهزة</text>
+  <text x="1128" y="420" font-size="30" text-anchor="end" fill="#39d2c0" font-family="Segoe UI,Tahoma,Arial,sans-serif">omp-top-200-addons · alqudimi.github.io</text>
+  <rect x="72" y="520" width="1056" height="2" fill="#30363d"/>
+  <text x="72" y="568" font-size="24" fill="#6e7b8b" font-family="Segoe UI,Tahoma,Arial,sans-serif">بيانات حقيقية من npm وpi.dev — HTML/CSS/JS خالص بلا مكتبات</text>
+</svg>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@howaboua/pi-cache-hit-predictor — إضافة Oh My Pi | الدليل العربي</title>
+<meta name="description" content="@howaboua/pi-cache-hit-predictor — إضافة Oh My Pi: يتنبأ بالبادئات القابلة لإعادة الاستخدام من ذاكرة prompt-cache عندما يبدّل Pi النموذج أو مسار الاستدلال، لتوف">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a371f7'/%3E%3Ctext x='32' y='42' font-size='34' text-anchor='middle' fill='white' font-family='monospace'%3Eπ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-pkg="howaboua-pi-cache-hit-predictor">
+<div class="wrap">
+  <nav class="crumbs">
+    <a href="../index.html">الدليل</a>
+    <span class="sep">/</span>
+    <span>السياق والضغط</span>
+    <span class="sep">/</span>
+    <span style="direction:ltr;unicode-bidi:isolate;font-family:var(--mono)">@howaboua/pi-cache-hit-predictor</span>
+  </nav>
+
+  <section class="dhero">
+    <h1>@howaboua/pi-cache-hit-predictor</h1>
+    <div class="meta">
+      <span>الناشر: <b style="color:var(--tx)">GitHub Actions</b></span>
+      <span>· آخر نشر: 16 ديسمبر 2026</span>
+      <span>· التحميلات الشهرية: <b style="color:var(--acc2);font-family:var(--mono)">54،800</b></span>
+      <span>· الترتيب العام: <b style="color:var(--acc);font-family:var(--mono)">#48</b> من 200</span>
+    </div>
+    <div class="badges">
+      <span class="badge t-ext">ملحق</span>
+      <span class="badge cat">السياق والضغط</span>
+      <span class="badge dl">54.8K تحميل/شهر</span>
+      <span class="tag" style="cursor:default">prompt-cache</span><span class="tag" style="cursor:default">cache-prediction</span><span class="tag" style="cursor:default">model-switching</span><span class="tag" style="cursor:default">context</span><span class="tag" style="cursor:default">compaction</span>
+    </div>
+    <div class="installbox">
+      <div class="lbl">أمر التثبيت (Oh My Pi):</div>
+      <div class="row">
+        <code><b>omp plugin install</b> @howaboua/pi-cache-hit-predictor</code>
+        <button class="copy" data-copy="omp plugin install @howaboua/pi-cache-hit-predictor">نسخ الأمر</button>
+        <button class="fav" data-fav="howaboua-pi-cache-hit-predictor" aria-label="المفضلة" title="أضفها إلى المفضلة"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 12.94l-3.72 2.18.79-4.22-2.86-2.8 4.24-.53L8 .75l1.55 3.82 4.24.53-2.86 2.8.79 4.22L8 12.94z"/></svg></button>
+      </div>
+      <div class="lbl" style="margin-top:10px">البديل على Pi الكلاسيكي:</div>
+      <div class="row"><code><b>pi install npm:</b>@howaboua/pi-cache-hit-predictor</code></div>
+    </div>
+  </section>
+
+  <section class="doc">
+    <h2>ما هذه الإضافة؟</h2>
+    <p><b>@howaboua/pi-cache-hit-predictor</b> يتنبأ بالبادئات القابلة لإعادة الاستخدام من ذاكرة prompt-cache عندما يبدّل Pi النموذج أو مسار الاستدلال، لتوفير الرموز. وهي ملحق (extension) على هيئة وحدة TypeScript/JavaScript تُحمَّل عند بدء جلسة Pi، ويستطيع تسجيل أدوات جديدة ليمدها للنموذج، أو أوامر slash، أو معالجات أحداث ودورة حياة — وفق نمط الإضافات الموثّق في دليل Pi للإضافات..</p><p>هذه الإضافة من عائلة «السياق والضغط»: أدوات توسّع ما يستطيع الوكيل الاحتفاظ به في نافذة السياق، وتضغطه، وتحسّن استفادته من الكاش — أي جلسات أطول وتكلفة رموز أقل.</p>
+    <blockquote class="note" style="border-color:var(--bd);background:var(--bg2)">
+      <b>الوصف الأصلي من npm:</b><br><span style="direction:ltr;unicode-bidi:isolate;display:block;font-size:12.5px;color:var(--tx2);margin-top:4px">Predicts reusable prompt-cache prefixes when Pi switches model or reasoning lanes.</span>
+    </blockquote>
+  </section>
+
+  <section class="doc">
+    <h2>الوظيفة والقدرات</h2>
+    <ul>
+      <li><b>الغرض الأساسي:</b> يتنبأ بالبادئات القابلة لإعادة الاستخدام من ذاكرة prompt-cache عندما يبدّل Pi النموذج أو مسار الاستدلال، لتوفير الرموز.</li><li>تُحمّل عند بدء جلسة الوكيل، وتستطيع — بحسب طبيعتها — تسجيل أدوات LLM جديدة، أو أوامر slash، أو معالجات أحداث، أو مزوّدين، أو عارضات مخصصة للرسائل.</li><li>الوسوم الدالة عليها على npm: <code>prompt-cache، cache-prediction، model-switching، context، compaction</code>.</li><li>التثبيت موحّد عبر نظام حزم Pi على npm، وتظهر بعد التثبيت ضمن <code>/plugins list</code>.</li>
+    </ul>
+  </section>
+
+  <section class="doc">
+    <h2>التثبيت خطوة بخطوة</h2>
+    <ol>
+      <li><b>ثبّت Oh My Pi أولاً</b> إن لم يكن مثبتاً: <code>curl -fsSL https://omp.sh/install | sh</code> (أو <code>bun install -g @oh-my-pi/pi-coding-agent</code>؛ يتطلب bun 1.4.4 أو أحدث). على Windows: <code>irm https://omp.sh/install.ps1 | iex</code>.</li>
+      <li><b>ثبّت هذه الحزمة</b> من الطرفية: <code>omp plugin install @howaboua/pi-cache-hit-predictor</code> — تثبيت npm قياسي داخل دليل إضافات omp (~/.omp/plugins) عبر bun.</li>
+      <li><b>البديل الرسمي على Pi</b> (الفهرس الموثق في pi.dev): <code>pi install npm:@howaboua/pi-cache-hit-predictor</code>.</li>
+      <li><b>أعد فتح الجلسة</b> ثم تحقق من التثبيت بأمر <code>/plugins list</code> الذي يعرض ملحقات npm والماركت بليس المثبتة وحالة تفعيلها.</li>
+    </ol>
+    <p>ملاحظة: إضافات Pi تُحمّل عند بدء الجلسة؛ إن كانت الحزمة تتطلب مفاتيح أو متغيرات بيئة خاصة، فتفاصيلها في صفحة npm للحزمة (الرابط في جدول المعلومات أدناه).</p>
+  </section>
+
+  <section class="doc">
+    <h2>الاستخدام</h2>
+    <p>يتنبأ بالبادئات القابلة لإعادة الاستخدام من ذاكرة prompt-cache عندما يبدّل Pi النموذج أو مسار الاستدلال، لتوفير الرموز.</p><p>عملياً: ثبّتها ثم أعد فتح الجلسة، وستجد أدواتها وأوامرها المتاحة للنموذج مباشرة؛ أغلب هذه الإضافات تفعّل نفسها تلقائياً بعد التثبيت، وبعضها يحتاج تهيئة بسيطة في ملف الإعدادات — راجع صفحة npm للحزمة إن احتجت مفتاحاً أو متغير بيئة معيناً.</p>
+  </section>
+
+  <section class="doc">
+    <h2>الفائدة — لماذا تثبّتها؟</h2>
+    <p>الجلسات الطويلة هي مقتلة الوكلاء: تنفد نافذة السياق فينسي الوكيل نصف المهمة. إضافات هذه العائلة تضغط السياق وتحسّن الكاش فيعمل وكيلك لساعات بتكلفة أقل بكثير. وبالنسبة لهذه الحزمة تحديداً: يتنبأ بالبادئات القابلة لإعادة الاستخدام من ذاكرة prompt-cache عندما يبدّل Pi النموذج أو مسار الاستدلال، لتوفير الرموز.</p>
+    <p>تنصيبها قرار منخفض المخاطرة عموماً: إضافات Pi معزولة عن نواة الوكيل، ويمكن تعطيلها أو إزالتها بأمر واحد (<code>omp plugin uninstall @howaboua/pi-cache-hit-predictor</code>) دون أثر جانبي على بقية النظام.</p>
+  </section>
+
+  <section class="doc">
+    <h2>معلومات الحزمة</h2>
+    <table class="infotable">
+      <tr><th>اسم الحزمة</th><td><span class="ltr">@howaboua/pi-cache-hit-predictor</span></td></tr>
+      <tr><th>النوع</th><td>ملحق</td></tr>
+      <tr><th>الفئة</th><td>السياق والضغط</td></tr>
+      <tr><th>الناشر على npm</th><td><span class="ltr">GitHub Actions</span></td></tr>
+      <tr><th>آخر نشر</th><td>16 ديسمبر 2026</td></tr>
+      <tr><th>التحميلات (آخر شهر)</th><td><span class="ltr">54،800</span></td></tr>
+      <tr><th>الترتيب في هذا الدليل</th><td>#48 من 200 (بحسب التحميلات)</td></tr>
+      <tr><th>صفحة npm</th><td><a href="https://www.npmjs.com/package/@howaboua/pi-cache-hit-predictor" target="_blank" rel="noopener">https://www.npmjs.com/package/@howaboua/pi-cache-hit-predictor</a></td></tr>
+      <tr><th>المستودع</th><td><a href="https://github.com/IgorWarzocha/howaboua-agent-stuff" target="_blank" rel="noopener">https://github.com/IgorWarzocha/howaboua-agent-stuff</a></td></tr>
+      <tr><th>أمر التثبيت</th><td><span class="ltr">omp plugin install @howaboua/pi-cache-hit-predictor</span></td></tr>
+    </table>
+    <div class="note"><b>المصدر:</b> البيانات أعلاه من سجل npm وفهرس pi.dev الرسمي بتاريخ 18 ديسمبر 2026، والوصف مترجم أميناً عن وصف الحزمة الرسمي. راجع صفحة npm للحزمة لآخر التحديثات والإصدارات.</div>
+  </section>
+
+  <section class="doc">
+    <h2>إضافات ذات صلة (السياق والضغط)</h2>
+    <div class="related">
+      <a class="relcard" href="billion-context.html">
+<span class="pname" dir="ltr">billion-context</span>
+<span class="rdl">3.4M تحميل/شهر</span>
+<span class="rdesc">إضافة ضغط سياق تعمل مع كل الوكلاء (pi وOpenCode وCodex وClaude Code وغيرهم): نوافذ سياق صغيرة تكفي (سياق 100K يعد كافياً)، رموز أقل بخمس مرات، وجلسات </span>
+</a>
+<a class="relcard" href="context-mode.html">
+<span class="pname" dir="ltr">context-mode</span>
+<span class="rdl">340.3K تحميل/شهر</span>
+<span class="rdesc">موفّر نافذة السياق لوكلاء البرمجة (يدعم 11 وكيل برمجة): محلي ومجاني — تنفيذ معزول في sandbox وبحث FTS5 واستمرارية للجلسات.</span>
+</a>
+<a class="relcard" href="pi-rtk-optimizer.html">
+<span class="pname" dir="ltr">pi-rtk-optimizer</span>
+<span class="rdl">133.1K تحميل/شهر</span>
+<span class="rdesc">إضافة Pi تحسّن إعادة كتابة أوامر RTK وضغط مخارج الأدوات لوكيل البرمجة، فيقل حجم السياق المستهلك.</span>
+</a>
+<a class="relcard" href="pi-context-view.html">
+<span class="pname" dir="ltr">pi-context-view</span>
+<span class="rdl">79.7K تحميل/شهر</span>
+<span class="rdesc">إضافة Pi لتصوّر استهلاك السياق وفحص الأجزاء الخفية من الجلسة: الترويسة الأساسية وتعريفات الأدوات وحقن الإضافات.</span>
+</a>
+    </div>
+  </section>
+</div>
+
+<button class="backtop" title="عودة لأعلى"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 3.5l4.5 4.5H10v4.5H6V8H3.5L8 3.5z"/></svg></button>
+<script src="../assets/js/detail.js"></script>
+</body>
+</html>
